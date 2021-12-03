@@ -3,6 +3,7 @@
 - [[Quick Start]]
 - [[Settings]]
 - [[Customization]]
+    - [[Index Field]]
     - [[Tag Resolver]]
     - [[Items Store]]
     - [[Custom Filter]]
